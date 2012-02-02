@@ -1,5 +1,0 @@
-|_. Proposal |_. Who is working on it |
-| HTTP client library | stefano |
-|  A reasonably quick substring-matching library | You ? |
-| Database | You ? |
-| Image manipulation (resizing, etc.) | You? |
