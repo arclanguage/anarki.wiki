@@ -1,5 +1,3 @@
 Welcome to arc-wiki, also known as Anarki!
 
 Here we put Arc libraries and enhancements for experimentation and sharing.
-
-Want to contribute? Look for ideas at the [[libraries TODO list]]
