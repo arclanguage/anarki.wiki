@@ -1,7 +1,7 @@
 # Things built in Arc or Anarki
 
-## Hacker News
+* [Hacker News](https://news.ycombinator.com)
 
-## Arc and Anarki
+* [unit-test.arc](https://bitbucket.org/zck/unit-test.arc), Anarki's 'official' unit-testing framework.
 
-The language has a small Racket base, then is self-hosted from there.
+* [ReadWarp](https://github.com/akkartik/readwarp), a feedreader service (now defunct).
