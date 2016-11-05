@@ -1,3 +1,5 @@
+Documentation is [here](https://arclanguage.github.io/ref/).
+
 #### Known issues
 
 The news server may sometimes run out of memory, especially if you are running with low RAM. To automatically restart:
