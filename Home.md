@@ -11,3 +11,7 @@ $ while true; do ./run-news; sleep 5; done
 Once you start this, to kill the server you'll need to hit ctrl-c twice instead of once.
 
 (From http://arclanguage.org/item?id=18900)
+
+---
+
+[Old wiki.](https://sites.google.com/site/arclanguagewiki)
